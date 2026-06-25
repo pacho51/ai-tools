@@ -1,0 +1,19 @@
+[project]
+name = "ai-tools"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Pavel Petrenko", email = "pavel.p@sqlinkdigital.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "typer>=0.26.7",
+]
+
+[project.scripts]
+ai-tools = "ai_tools:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
