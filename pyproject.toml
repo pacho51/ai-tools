@@ -1,7 +1,7 @@
 [project]
 name = "ai-tools"
 version = "0.1.0"
-description = "Add your description here"
+description = "Lightweight, composable CLI tools for AI-assisted software development."
 readme = "README.md"
 authors = [
     { name = "Pavel Petrenko", email = "pavel.p@sqlinkdigital.com" }
@@ -12,8 +12,15 @@ dependencies = [
 ]
 
 [project.scripts]
-ai-tools = "ai_tools:main"
+ai-tools = "ai_tools.cli:app"
 
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
