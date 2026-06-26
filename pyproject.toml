@@ -13,6 +13,7 @@ dependencies = [
 
 [project.scripts]
 ai-tools = "ai_tools.cli:app"
+repo2md = "ai_tools.repo2md:app"
 
 [build-system]
 requires = ["hatchling"]
